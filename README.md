@@ -1,17 +1,35 @@
-# expense_tracker
+ 
+# Expense Tracker
 
-A new Flutter project.
+A Flutter-based personal expense tracking application.
+
+## Features
+
+- Track income and expenses
+- Automatic Android SMS transaction detection
+- Categorize transactions
+- Monthly budgets
+- Monthly savings tracking
+- Bills and reminders
+- Financial health insights
+- SQLite local database
+
+## Technology Stack
+
+- Flutter
+- Dart
+- SQLite
+- Android SMS permissions
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Install Flutter, then run:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Privacy
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Transaction data is stored locally on the device.

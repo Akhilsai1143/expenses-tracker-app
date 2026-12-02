@@ -1,0 +1,30 @@
+ 
+name: expense_tracker
+description: A local offline Flutter expense tracker.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  intl: ^0.20.2
+  fl_chart: ^1.0.0
+  permission_handler: ^13.0.2
+  flutter_sms_inbox: ^1.0.5
+  share_plus: ^13.3.1
+  csv: ^8.0.0
+  flutter_local_notifications: ^23.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: ^2.4.7
+
+flutter:
+  uses-material-design: true
